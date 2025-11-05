@@ -167,7 +167,7 @@ document.querySelectorAll('.nav-menu a').forEach(link => {
 // Preload critical images
 function preloadImages() {
     const imageUrls = [
-        'assets/mobil/hero-car.jpg'
+        'Assets/mobil/hero-car.jpg'
     ];
     
     imageUrls.forEach(url => {

@@ -152,7 +152,7 @@ body {
     position: relative;
     height: 90vh;
     min-height: 600px;
-    background-image: url('assets/mobil/hero-car.jpg');
+    background-image: url('Assets/mobil/hero-car.jpg');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;

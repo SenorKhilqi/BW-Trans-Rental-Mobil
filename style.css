@@ -474,7 +474,7 @@ body {
 
 /* About Section */
 .about-section {
-    padding: 100px 0;
+    padding: 30px 0;
     background: linear-gradient(to bottom, var(--white) 0%, var(--light-color) 100%);
 }
 
@@ -1242,7 +1242,7 @@ body {
     .about-section,
     .info-section,
     .location-section {
-        padding: 60px 0;
+        padding: 30px 0;
     }
 
     .features-grid,
@@ -1474,4 +1474,181 @@ html {
 ::-moz-selection {
     background: var(--secondary-color);
     color: var(--white);
+}
+
+/* Company Documents Section */
+.company-docs {
+    background: linear-gradient(to bottom, var(--light-color) 0%, var(--white) 100%);
+}
+
+.docs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 3rem;
+    margin-top: 3rem;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.doc-card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid var(--border-color);
+    text-align: center;
+}
+
+.doc-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(59, 130, 246, 0.15);
+}
+
+.doc-image {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    object-fit: cover;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.doc-card:hover .doc-image {
+    transform: scale(1.02);
+}
+
+.doc-card p {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+/* Location Images */
+.location-images {
+    margin: 3rem 0;
+}
+
+.location-image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2.5rem;
+    margin-bottom: 3rem;
+}
+
+.location-img-card {
+    background: var(--white);
+    padding: 1.5rem;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid var(--border-color);
+    text-align: center;
+}
+
+.location-img-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(59, 130, 246, 0.15);
+}
+
+.location-img {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.location-img-card:hover .location-img {
+    transform: scale(1.02);
+}
+
+.location-img-card p {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+/* Price List Section */
+.pricelist-section {
+    padding: 100px 0;
+    background: linear-gradient(to bottom, var(--white) 0%, var(--light-color) 100%);
+}
+
+.pricelist-container {
+    max-width: 1000px;
+    margin: 3rem auto 0;
+    background: var(--white);
+    padding: 2.5rem;
+    border-radius: 24px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+    border: 1px solid var(--border-color);
+}
+
+.pricelist-container:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 60px rgba(59, 130, 246, 0.15);
+}
+
+.pricelist-image {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    display: block;
+    object-fit: contain;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Responsive Design for Images */
+@media (max-width: 768px) {
+    .docs-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 0 1rem;
+    }
+    
+    .doc-card {
+        padding: 1.5rem;
+    }
+    
+    .location-image-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .location-img-card {
+        padding: 1.2rem;
+    }
+    
+    .pricelist-container {
+        padding: 1.5rem;
+        margin: 2rem 1rem 0;
+    }
+    
+    .company-docs,
+    .pricelist-section {
+        padding: 10px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .doc-card,
+    .location-img-card,
+    .pricelist-container {
+        border-radius: 16px;
+        padding: 1rem;
+    }
+    
+    .doc-image,
+    .location-img,
+    .pricelist-image {
+        border-radius: 12px;
+    }
 }
